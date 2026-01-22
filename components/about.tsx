@@ -19,8 +19,8 @@ export function About() {
 		},
 		{
 			icon: <Award className="h-6 w-6 text-primary" />,
-			title: "Dokter Berpengalaman",
-			desc: "Ditangani langsung oleh dokter yang telah menangani ribuan kasus sunat.",
+			title: "Mantri Berpengalaman",
+			desc: "Ditangani langsung oleh mantri yang telah menangani ribuan kasus sunat.",
 		},
 	];
 

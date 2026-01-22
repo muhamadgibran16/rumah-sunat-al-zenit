@@ -94,7 +94,7 @@ export function BookingSection() {
 
 					<div className="relative h-96 lg:h-auto bg-gray-200">
 						<iframe
-							src="https://maps.google.com/maps?q=Jl.+Cisadane,+Joho,+Adiraja,+Kec.+Adipala,+Kabupaten+Cilacap,+Jawa+Tengah+53271&t=&z=15&ie=UTF8&iwloc=&output=embed"
+							src="https://maps.google.com/maps?q=-7.6511064,109.1774593&t=&z=20&ie=UTF8&iwloc=&output=embed"
 							width="100%"
 							height="100%"
 							style={{ border: 0 }}

@@ -28,7 +28,7 @@ export function Hero() {
 
 						<p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
 							Rumah Sunat Al Zenit menghadirkan pengalaman sunat yang
-							menyenangkan dengan teknologi terkini. Ditangani oleh dokter
+							menyenangkan dengan teknologi terkini. Ditangani oleh mantri Zainudin
 							berpengalaman, aman, higienis, dan ramah anak.
 						</p>
 
@@ -49,7 +49,7 @@ export function Hero() {
 						<div className="pt-8 flex items-center justify-center lg:justify-start gap-8 text-sm font-medium text-gray-500 dark:text-gray-400">
 							<div className="flex items-center gap-2">
 								<CheckCircle2 className="h-5 w-5 text-green-500" />
-								<span>Dokter Profesional</span>
+								<span>Mantri Profesional</span>
 							</div>
 							<div className="flex items-center gap-2">
 								<CheckCircle2 className="h-5 w-5 text-green-500" />
@@ -94,7 +94,7 @@ export function Hero() {
 									<p className="font-bold text-gray-900 dark:text-white">
 										Rating 4.9/5
 									</p>
-									<p className="text-xs text-gray-500">Dari 500+ Pasien Puas</p>
+									<p className="text-xs text-gray-500">Dari 2000+ Pasien Puas</p>
 								</div>
 							</div>
 						</div>

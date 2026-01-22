@@ -36,7 +36,7 @@ export function Services() {
 				"Layanan khusus untuk anak dengan kondisi gemuk (mikropenis tertimbun lemak) tanpa perlu terapi hormon.",
 			icon: <Leaf className="h-8 w-8 text-white" />,
 			color: "bg-green-500",
-			features: ["Tanpa Diet Ketat", "Dokter Spesialis", "Nyaman"],
+			features: ["Tanpa Diet Ketat", "Mantri Spesialis", "Nyaman"],
 		},
 	];
 
@@ -52,7 +52,7 @@ export function Services() {
 					</p>
 					<p className="mt-4 max-w-2xl text-xl text-gray-500 dark:text-gray-400 mx-auto">
 						Pilih metode yang paling sesuai untuk buah hati Anda. Konsultasikan
-						dengan dokter kami untuk rekomendasi terbaik.
+						dengan kami untuk rekomendasi terbaik.
 					</p>
 				</div>
 
